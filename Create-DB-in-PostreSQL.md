@@ -42,7 +42,7 @@ ALTER TABLE public.clips
 ## For create table styles
 CREATE TABLE public.styles
 (
-  id integer NOT NULL,
+  id integer NOT NULL DEFAULT nextval('styles_id_seq'::regclass),
   name character varying(255),
   description text,
   CONSTRAINT styles_pkey PRIMARY KEY (id)
