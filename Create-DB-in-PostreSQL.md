@@ -54,17 +54,17 @@ ALTER TABLE public.styles
   OWNER TO postgres;
 
 # 4) Create table artists 
-## for delete table styles
+## for delete table artists
    DROP TABLE public.artists; 
 ***
-## For create table styles
+## For create table artists
 
 CREATE TABLE public.artists
 (
-  id integer NOT NULL,
+  id serial primary key,
   name character varying(255),
-  country_code integer,
-  CONSTRAINT artists_pkey PRIMARY KEY (id)
+  biography character varying(255),
+  country_code integer
 )
 WITH (
   OIDS=FALSE
