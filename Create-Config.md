@@ -5,8 +5,8 @@ package DBConf;
 
 public abstract class PostgreSql {
     private static String url = "jdbc:postgresql://127.0.0.1:5432/MusicHub";
-    private static String owner = "postgres";
-    private static String root = "123";
+    private static String owner = "*";
+    private static String root = "*";
 
     public static String getUrl() {
         return url;
