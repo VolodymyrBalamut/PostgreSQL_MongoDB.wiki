@@ -37,7 +37,7 @@ ALTER TABLE public.clips
 
 # 3) Create table styles
 ## For delete table styles
--- DROP TABLE public.styles; 
+   DROP TABLE public.styles; 
 ***
 ## For create table styles
 CREATE TABLE public.styles
