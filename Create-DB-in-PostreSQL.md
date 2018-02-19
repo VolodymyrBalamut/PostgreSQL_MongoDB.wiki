@@ -18,7 +18,9 @@ CREATE DATABASE "MusicHub"
 
 -- DROP TABLE public.clips; //for delete table clips
 
-//for create table clips
+***
+## For create table clips
+***
 CREATE TABLE public.clips
 (
   id integer NOT NULL DEFAULT nextval('clips_id_seq'::regclass),
