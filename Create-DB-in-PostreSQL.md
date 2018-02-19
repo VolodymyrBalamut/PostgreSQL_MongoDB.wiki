@@ -2,6 +2,8 @@
 
 -- DROP DATABASE "MusicHub"; // for delete db
 
+***
+
 //for create db, input your owner, if you have other.
 CREATE DATABASE "MusicHub"
   WITH OWNER = postgres
