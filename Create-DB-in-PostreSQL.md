@@ -16,10 +16,11 @@ CREATE DATABASE "MusicHub"
        CONNECTION LIMIT = -1;
 # 2) Create table clips
 
--- DROP TABLE public.clips; //for delete table clips
+## For delete table clips:
+DROP TABLE public.clips; 
 
 ***
-## For create table clips
+## For create table clips:
 ***
 CREATE TABLE public.clips
 (
