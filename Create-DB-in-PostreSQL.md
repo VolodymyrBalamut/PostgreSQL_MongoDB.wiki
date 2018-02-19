@@ -1,7 +1,7 @@
 # 1) Create DATABASE
 ## For delete  db:
 -- DROP DATABASE "MusicHub";
-##for create db, input your owner, if you have other.
+## For create db, input your owner, if you have other.
 
 ***
 CREATE DATABASE "MusicHub"
