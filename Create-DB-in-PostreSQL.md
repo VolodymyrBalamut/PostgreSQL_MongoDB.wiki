@@ -36,10 +36,10 @@ ALTER TABLE public.clips
   OWNER TO postgres;
 
 # 3) Create table styles
-
--- DROP TABLE public.styles; //for delete table styles
-
-//for create table styles
+## For delete table styles
+-- DROP TABLE public.styles; 
+***
+## For create table styles
 CREATE TABLE public.styles
 (
   id integer NOT NULL,
@@ -54,10 +54,10 @@ ALTER TABLE public.styles
   OWNER TO postgres;
 
 # 4) Create table artists 
-
--- DROP TABLE public.artists; //for delete table styles
-
-//for create table styles
+## for delete table styles
+   DROP TABLE public.artists; 
+***
+## For create table styles
 
 CREATE TABLE public.artists
 (
